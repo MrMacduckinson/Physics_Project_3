@@ -4,7 +4,7 @@
 
 **[Интерактивный атлас](https://atlas.sinista.party/)** · [Скачать все замеры в ZIP](https://github.com/MrMacduckinson/Physics_Project_3/archive/refs/heads/main.zip) · [Как читать данные](DATA.md)
 
-Атлас готовится к запуску. Замеры доступны в этом репозитории.
+[Как менялись маршруты до Таллина](https://atlas.sinista.party/Routes.html) · [Скачать разбор в PDF](https://atlas.sinista.party/Routes.pdf)
 
 ## С чего начать
 
