@@ -1,0 +1,38 @@
+﻿asn,version,changed_utc,attribute,value,source
+35278,19,2024-04-16T12:34:40Z,import,from AS9002 accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS35278/versions/19.json
+35278,19,2024-04-16T12:34:40Z,export,to AS9002 announce AS35278,https://rest.db.ripe.net/ripe/aut-num/AS35278/versions/19.json
+35278,19,2024-04-16T12:34:40Z,import,from AS57304 accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS35278/versions/19.json
+9002,2327,2026-12-03T20:59:03Z,import,from AS3216 action pref=200; accept AS-SOVAM,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2327.json
+9002,2327,2026-12-03T20:59:03Z,import,from AS3920 action pref=100; accept AS3920:AS-3920,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2327.json
+9002,2327,2026-12-03T20:59:03Z,import,from AS57304 action pref=100; accept AS57304:AS-RETN-RU,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2327.json
+9002,2328,2026-12-07T20:59:02Z,import,from AS3216 action pref=200; accept AS-SOVAM,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2328.json
+9002,2328,2026-12-07T20:59:02Z,import,from AS3920 action pref=100; accept AS3920:AS-3920,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2328.json
+9002,2328,2026-12-07T20:59:02Z,import,from AS57304 action pref=100; accept AS57304:AS-RETN-RU,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2328.json
+9002,2329,2026-12-09T20:59:03Z,import,from AS3216 action pref=200; accept AS-SOVAM,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2329.json
+9002,2329,2026-12-09T20:59:03Z,import,from AS3920 action pref=100; accept AS3920:AS-3920,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2329.json
+9002,2329,2026-12-09T20:59:03Z,import,from AS57304 action pref=100; accept AS57304:AS-RETN-RU,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2329.json
+9002,2330,2026-12-10T20:59:02Z,import,from AS3216 action pref=200; accept AS-SOVAM,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2330.json
+9002,2330,2026-12-10T20:59:02Z,import,from AS3920 action pref=100; accept AS3920:AS-3920,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2330.json
+9002,2330,2026-12-10T20:59:02Z,import,from AS57304 action pref=100; accept AS57304:AS-RETN-RU,https://rest.db.ripe.net/ripe/aut-num/AS9002/versions/2330.json
+57304,206,2026-12-03T19:59:13Z,import,from AS3216 action pref=200; accept AS-SOVAM,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/206.json
+57304,206,2026-12-03T19:59:13Z,import,from AS9002 action pref=200; accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/206.json
+57304,206,2026-12-03T19:59:13Z,export,to AS9002 announce AS57304:AS-RETN-RU,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/206.json
+57304,206,2026-12-03T19:59:13Z,import,from AS49505 action pref=100; accept AS-SELECTEL,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/206.json
+57304,206,2026-12-03T19:59:13Z,export,to AS49505 announce ANY,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/206.json
+57304,207,2026-12-07T19:59:13Z,import,from AS3216 action pref=200; accept AS-SOVAM,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/207.json
+57304,207,2026-12-07T19:59:13Z,import,from AS9002 action pref=200; accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/207.json
+57304,207,2026-12-07T19:59:13Z,export,to AS9002 announce AS57304:AS-RETN-RU,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/207.json
+57304,207,2026-12-07T19:59:13Z,import,from AS49505 action pref=100; accept AS-SELECTEL,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/207.json
+57304,207,2026-12-07T19:59:13Z,export,to AS49505 announce ANY,https://rest.db.ripe.net/ripe/aut-num/AS57304/versions/207.json
+49505,122,2026-11-09T08:30:04Z,import,from AS3216 accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/122.json
+49505,122,2026-11-09T08:30:04Z,import,from AS9002 accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/122.json
+49505,122,2026-11-09T08:30:04Z,export,to AS9002 announce AS-SELECTEL,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/122.json
+49505,122,2026-11-09T08:30:04Z,remarks,101 RETN / AS57304,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/122.json
+49505,122,2026-11-09T08:30:04Z,remarks,186 Beeline / AS3216,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/122.json
+49505,123,2026-12-08T19:01:41Z,import,from AS3216 accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json
+49505,123,2026-12-08T19:01:41Z,import,from AS9002 accept ANY,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json
+49505,123,2026-12-08T19:01:41Z,export,to AS9002 announce AS-SELECTEL,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json
+49505,123,2026-12-08T19:01:41Z,import,from AS29076 accept AS-CITYTELECOM,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json
+49505,123,2026-12-08T19:01:41Z,export,to AS29076 announce AS-SELECTEL,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json
+49505,123,2026-12-08T19:01:41Z,remarks,101 RETN / AS57304,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json
+49505,123,2026-12-08T19:01:41Z,remarks,186 Beeline / AS3216,https://rest.db.ripe.net/ripe/aut-num/AS49505/versions/123.json

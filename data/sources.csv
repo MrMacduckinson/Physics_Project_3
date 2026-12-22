@@ -1,0 +1,1483 @@
+﻿source_id,network,asn,point
+N0001,Selectel,AS49505,VPS / ВМ
+N0002,Selectel,AS49505,VPS / ВМ
+N0003,Hetzner,AS24940,VPS / ВМ
+N0004,Selectel,AS49505,VPS / ВМ
+N0005,HostUp,AS214640,VPS / ВМ
+N0006,TakeHost,AS214639,VPS / ВМ
+N0007,Sprinthost,AS35278,VPS / ВМ
+N0008,TakeHost,AS204785,VPS / ВМ
+N0009,Cloudrix,AS214891,VPS / ВМ
+N0010,Aeza,AS216246,Зонд Globalping
+N0011,Alex Group,AS212165,Зонд Globalping
+N0012,Veesp,AS43317,Зонд Globalping
+N0013,Selectel,AS49505,Зонд Globalping
+N0014,ПортТелеком,AS34470,Зонд Globalping
+N0015,Misaka,AS57578,Зонд Globalping
+N0016,S.SETEVAYA SVYAZ,AS8440,Зонд Globalping
+N0017,M247,AS9009,Зонд Globalping
+N0018,Cherry Servers,AS214159,Зонд Globalping
+N0019,SkyNet,AS35807,Зонд Globalping
+N0020,ЭР-Телеком,AS41733,Зонд Globalping
+N0021,ЭР-Телеком,AS51570,Зонд Globalping
+N0022,Timeweb,AS9123,Зонд Globalping
+N0023,Sprinthost,AS35278,Зонд Globalping
+N0024,EDIS Global,AS57169,Зонд Globalping
+N0025,FastVPS,AS200487,Зонд Globalping
+N0026,Казахтелеком,AS9198,Зонд Globalping
+N0027,Казахтелеком,AS9198,Зонд Globalping
+N0028,IHOR Hosting,AS209641,Зонд Globalping
+N0029,SERV.HOST GROUP,AS207957,Зонд Globalping
+N0030,SERV.HOST GROUP,AS207957,Зонд Globalping
+N0031,Obenet,AS3399,Зонд Globalping
+N0032,Ultahost,AS214036,Зонд Globalping
+N0033,EdgeCenter,AS210756,Зонд RIPE Atlas
+N0034,Ростелеком,AS12389,Зонд RIPE Atlas
+N0035,ПортТелеком,AS34470,Зонд RIPE Atlas
+N0036,ПортТелеком,AS34470,Зонд RIPE Atlas
+N0037,ВВГУ,AS33819,Зонд RIPE Atlas
+N0038,Владлинк,AS42038,Зонд RIPE Atlas
+N0039,ТТК,AS20485,Зонд RIPE Atlas
+N0040,SkyNet,AS35807,Зонд RIPE Atlas
+N0041,Подряд,AS196949,Зонд RIPE Atlas
+N0042,Сеть AS8749,AS8749,Зонд RIPE Atlas
+N0043,Ростелеком,AS12389,Зонд RIPE Atlas
+N0044,Castlegem,AS34689,Зонд Globalping
+N0045,Misaka,AS57578,Узел RIPE Atlas
+N0046,PIN,AS44050,Узел RIPE Atlas
+N0047,PIN,AS44050,Зонд RIPE Atlas
+N0048,SkyNet,AS35807,Зонд RIPE Atlas
+N0049,HostSlim,AS207083,Зонд Globalping
+N0050,xTom,AS3214,Зонд Globalping
+N0051,HostPapa,AS36352,Зонд Globalping
+N0052,Bell,AS577,Зонд Globalping
+N0053,Vultr,AS20473,Зонд Globalping
+N0054,H2.Nexus,AS215730,Зонд Globalping
+N0055,Citytelecom,AS28762,Зонд Globalping
+N0056,New Hosting Technologies,AS216334,Зонд Globalping
+N0057,Play2Go,AS215439,Зонд Globalping
+N0058,Bahnhof,AS8473,Зонд Globalping
+N0059,Tet,AS12578,Зонд Globalping
+N0060,Melbikomas,AS56630,Зонд Globalping
+N0061,Cloud,AS56971,Зонд Globalping
+N0062,Hetzner,AS24940,Зонд Globalping
+N0063,UpCloud,AS202053,Зонд Globalping
+N0064,Elisa,AS719,Зонд Globalping
+N0065,TakeHost,AS214639,Зонд Globalping
+N0066,HostHatch,AS63473,Зонд Globalping
+N0067,Miran,AS41722,Зонд Globalping
+N0068,PIN,AS216368,Зонд Globalping
+N0069,KDDI,AS2516,Зонд Globalping
+N0070,Oracle,AS31898,Зонд Globalping
+N0071,OVHcloud,AS16276,Зонд Globalping
+N0072,Telia,AS3249,Зонд Globalping
+N0073,CreaNova,AS51765,Зонд Globalping
+N0074,Glesys,AS42708,Зонд Globalping
+N0075,Scaleway,AS12876,Зонд Globalping
+N0076,Init7 (Switzerland),AS13030,Зонд Globalping
+N0077,HostHatch,AS63473,Зонд Globalping
+N0078,T-Mobile,AS8412,Зонд Globalping
+N0079,netcup,AS197540,Зонд Globalping
+N0080,xTom,AS3214,Зонд Globalping
+N0081,BaikalWestCom,AS50187,Зонд Globalping
+N0082,Сеть AS15493,AS15493,Зонд RIPE Atlas
+N0083,Сеть AS50158,AS50158,Зонд RIPE Atlas
+N0084,Сеть AS50158,AS50158,Зонд RIPE Atlas
+N0085,Netrouting,AS6206,Зонд RIPE Atlas
+N0086,Truenetwork,AS49673,Узел RIPE Atlas
+N0087,Tele2 Казахстан,AS48503,Узел RIPE Atlas
+N0088,Tele2 Казахстан,AS48503,Узел RIPE Atlas
+N0089,Tele2 Казахстан,AS48503,Узел RIPE Atlas
+N0090,Veesp,AS43317,Узел RIPE Atlas
+N0091,Транстелеком Казахстан,AS41798,Узел RIPE Atlas
+N0092,Selectel,AS49505,Узел RIPE Atlas
+N0093,Билайн,AS197556,Узел RIPE Atlas
+N0094,Билайн Казахстан,AS21299,Узел RIPE Atlas
+N0095,Билайн,AS197556,Узел RIPE Atlas
+N0096,Казахтелеком,AS9198,Узел RIPE Atlas
+N0097,Казахтелеком,AS9198,Узел RIPE Atlas
+N0098,Билайн Казахстан,AS21299,Узел RIPE Atlas
+N0099,Билайн Казахстан,AS21299,Узел RIPE Atlas
+N0100,Билайн,AS197556,Узел RIPE Atlas
+N0101,АлмаТел,AS39824,Узел RIPE Atlas
+N0102,Невалинк,AS42668,Зонд RIPE Atlas
+N0103,Сеть AS42893,AS42893,Зонд RIPE Atlas
+N0104,Сеть AS207952,AS207952,Зонд RIPE Atlas
+N0105,SkyNet,AS35807,Зонд RIPE Atlas
+N0106,IT-Region,AS43966,Зонд RIPE Atlas
+N0107,Сеть AS42518,AS42518,Зонд RIPE Atlas
+N0108,Сеть AS39503,AS39503,Зонд RIPE Atlas
+N0109,Selectel,AS49505,Зонд RIPE Atlas
+N0110,Ростелеком,AS12389,Зонд RIPE Atlas
+N0111,Новотелеком,AS31200,Зонд RIPE Atlas
+N0112,Сеть AS29329,AS29329,Зонд RIPE Atlas
+N0113,Сеть AS50544,AS50544,Зонд RIPE Atlas
+N0114,Сеть AS51645,AS51645,Зонд RIPE Atlas
+N0115,ЭР-Телеком,AS41733,Зонд RIPE Atlas
+N0116,Сеть AS207239,AS207239,Зонд RIPE Atlas
+N0117,Selectel,AS49505,Зонд RIPE Atlas
+N0118,Новотелеком,AS31200,Зонд RIPE Atlas
+N0119,Сеть AS48670,AS48670,Зонд RIPE Atlas
+N0120,ПАКТ,AS39087,Зонд RIPE Atlas
+N0121,Сеть AS196750,AS196750,Зонд RIPE Atlas
+N0122,RASCOM,AS20764,Зонд RIPE Atlas
+N0123,Selectel,AS49505,Зонд RIPE Atlas
+N0124,ЭР-Телеком,AS51570,Зонд RIPE Atlas
+N0125,Miran,AS41722,Зонд RIPE Atlas
+N0126,Global Network Management,AS42065,Зонд RIPE Atlas
+N0127,Selectel,AS50340,Зонд RIPE Atlas
+N0128,МГТС,AS25513,Зонд RIPE Atlas
+N0129,New Hosting Technologies,AS216334,Зонд RIPE Atlas
+N0130,Baxet,AS51659,Зонд RIPE Atlas
+N0131,Сибирские сети,AS34757,Зонд RIPE Atlas
+N0132,TVIP Media,AS51092,Зонд RIPE Atlas
+N0133,Eneva,AS200483,Зонд RIPE Atlas
+N0134,Сеть AS48558,AS48558,Зонд RIPE Atlas
+N0135,Adman,AS57494,Зонд RIPE Atlas
+N0136,EdgeCenter,AS210756,Зонд RIPE Atlas
+N0137,МТС,AS8359,Зонд RIPE Atlas
+N0138,Новотелеком,AS31200,Зонд RIPE Atlas
+N0139,Global Network Management,AS42065,Зонд RIPE Atlas
+N0140,Казахтелеком,AS9198,Зонд RIPE Atlas
+N0141,Veesp,AS43317,Зонд RIPE Atlas
+N0142,Sprinthost,AS35278,Зонд RIPE Atlas
+N0143,Baxet,AS49392,Зонд RIPE Atlas
+N0144,FastVPS,AS200487,Зонд RIPE Atlas
+N0145,Selectel,AS49505,Зонд RIPE Atlas
+N0146,FastVPS,AS200487,Зонд RIPE Atlas
+N0147,Сеть AS207822,AS207822,Зонд RIPE Atlas
+N0148,Timeweb,AS9123,Зонд RIPE Atlas
+N0149,Зонд RIPE Atlas,,Зонд RIPE Atlas
+N0150,Global Internet Solutions,AS207713,Зонд RIPE Atlas
+N0151,Sprinthost,AS35278,Зонд RIPE Atlas
+N0152,Timeweb,AS9123,Зонд RIPE Atlas
+N0153,Baxet,AS51659,Зонд RIPE Atlas
+N0154,Selectel,AS49505,Зонд RIPE Atlas
+N0155,Timeweb,AS9123,Зонд RIPE Atlas
+N0156,Adman,AS57494,Зонд RIPE Atlas
+N0157,Сеть AS21087,AS21087,Зонд RIPE Atlas
+N0158,IMAQLIQ,AS12555,Зонд RIPE Atlas
+N0159,Сеть AS5495,AS5495,Зонд RIPE Atlas
+N0160,Новотелеком,AS31200,Зонд RIPE Atlas
+N0161,Сеть AS5547,AS5547,Зонд RIPE Atlas
+N0162,ПАКТ,AS39087,Зонд RIPE Atlas
+N0163,Liner,AS42765,Зонд RIPE Atlas
+N0164,SkyNet,AS35807,Зонд RIPE Atlas
+N0165,Сибирские сети,AS34757,Зонд RIPE Atlas
+N0166,Сибирские сети,AS34757,Зонд RIPE Atlas
+N0167,Сеть AS48102,AS48102,Зонд RIPE Atlas
+N0168,Сибирские сети,AS34757,Зонд RIPE Atlas
+N0169,Global Network Management,AS42065,Зонд RIPE Atlas
+N0170,Ростелеком,AS12389,Зонд RIPE Atlas
+N0171,Сибирские сети,AS34757,Зонд RIPE Atlas
+N0172,Сеть AS213048,AS213048,Зонд RIPE Atlas
+N0173,Baxet,AS49392,Зонд RIPE Atlas
+N0174,Gcore,AS202422,Зонд RIPE Atlas
+N0175,Internet Company,AS48716,Зонд RIPE Atlas
+N0176,RASCOM,AS20764,Зонд RIPE Atlas
+N0177,Сеть AS197686,AS197686,Зонд RIPE Atlas
+N0178,SkyNet,AS35807,Зонд RIPE Atlas
+N0179,Liner,AS42765,Зонд RIPE Atlas
+N0180,EdgeCenter,AS210756,Зонд RIPE Atlas
+N0181,Ростелеком,AS12389,Зонд RIPE Atlas
+N0182,Baxet,AS51659,Зонд RIPE Atlas
+N0183,GHOSTnet,AS12586,Зонд RIPE Atlas
+N0184,RUVDS,AS214822,Зонд RIPE Atlas
+N0185,Global Internet Solutions,AS207713,Зонд RIPE Atlas
+N0186,SERV.HOST GROUP,AS207957,Зонд RIPE Atlas
+N0187,Adman,AS57494,Зонд RIPE Atlas
+N0188,Сеть AS42842,AS42842,Зонд RIPE Atlas
+N0189,Сеть AS33991,AS33991,Зонд RIPE Atlas
+N0190,Казахтелеком,AS9198,Зонд RIPE Atlas
+N0191,Казахтелеком,AS9198,Зонд RIPE Atlas
+N0192,SkyNet,AS35807,Зонд RIPE Atlas
+N0193,SkyNet,AS35807,Зонд RIPE Atlas
+N0194,Baxet,AS51659,Зонд RIPE Atlas
+N0195,SkyNet,AS35807,Зонд RIPE Atlas
+N0196,Сеть AS199860,AS199860,Зонд RIPE Atlas
+N0197,SkyNet,AS35807,Зонд RIPE Atlas
+N0198,SkyNet,AS35807,Зонд RIPE Atlas
+N0199,Сеть AS25534,AS25534,Зонд RIPE Atlas
+N0200,Gcore,AS202422,Зонд RIPE Atlas
+N0201,Сеть AS60930,AS60930,Зонд RIPE Atlas
+N0202,Казахтелеком,AS9198,Зонд RIPE Atlas
+N0203,Сеть AS41124,AS41124,Зонд RIPE Atlas
+N0204,Сеть AS29355,AS29355,Зонд RIPE Atlas
+N0205,Казахтелеком,AS9198,Зонд RIPE Atlas
+N0206,RUVDS,AS214822,Зонд RIPE Atlas
+N0207,Сеть AS205431,AS205431,Зонд RIPE Atlas
+N0208,EdgeCenter,AS210756,Зонд RIPE Atlas
+N0209,Ростелеком,AS12389,Зонд RIPE Atlas
+N0210,Ростелеком,AS12389,Зонд RIPE Atlas
+N0211,Сеть AS29046,AS29046,Зонд RIPE Atlas
+N0212,Билайн Казахстан,AS21299,Зонд RIPE Atlas
+N0213,RUVDS,AS214822,Зонд RIPE Atlas
+N0214,RUVDS,AS214822,Зонд RIPE Atlas
+N0215,Сеть AS57008,AS57008,Зонд RIPE Atlas
+N0216,Билайн,AS197556,Зонд RIPE Atlas
+N0217,Билайн Казахстан,AS21299,Зонд RIPE Atlas
+N0218,Сеть AS35168,AS35168,Зонд RIPE Atlas
+N0219,Сеть AS35104,AS35104,Зонд RIPE Atlas
+N0220,Scaleway,AS12876,Зонд Globalping
+N0221,DigitalOcean,AS14061,Зонд Globalping
+N0222,Scaleway,AS12876,Зонд Globalping
+N0223,DigitalOcean,AS14061,Зонд Globalping
+N0224,DigitalOcean,AS14061,Зонд Globalping
+N0225,OVHcloud,AS16276,Зонд Globalping
+N0226,OVHcloud,AS16276,Зонд Globalping
+N0227,UpCloud,AS202053,Зонд Globalping
+N0228,Google,AS396982,Зонд Globalping
+N0229,Google,AS396982,Зонд Globalping
+N0230,Сеть AS2497,AS2497,Узел RIPE Atlas
+N0231,Estonian Internet Foundation,AS51349,Узел RIPE Atlas
+N0232,Hetzner,AS24940,Узел RIPE Atlas
+N0233,Bahnhof,AS8473,Узел RIPE Atlas
+N0234,Kapsi,AS57692,Узел RIPE Atlas
+N0235,Habr Europe,AS204671,Узел RIPE Atlas
+N0236,Gcore,AS202422,Узел RIPE Atlas
+N0237,Deutsche Telekom,AS3320,Узел RIPE Atlas
+N0238,Сеть AS8308,AS8308,Узел RIPE Atlas
+N0239,Сеть AS3333,AS3333,Узел RIPE Atlas
+N0240,Vultr,AS20473,Узел RIPE Atlas
+N0241,xTom,AS3258,Зонд Globalping
+N0242,NLS Kazakhstan,AS200590,Зонд Globalping
+N0243,SMARTNET TOO,AS43994,Зонд Globalping
+N0244,HostPapa,AS36352,Зонд Globalping
+N0245,Nexeon Technologies,AS20278,Зонд Globalping
+N0246,PrefixLabs,AS218664,Зонд Globalping
+N0247,Сеть AS24971,AS24971,Узел RIPE Atlas
+N0248,МТС,AS8359,Зонд Globalping
+N0249,Сеть AS60396,AS60396,Узел RIPE Atlas
+N0250,Pirkan Opiskelija-asunnot,AS39484,Узел RIPE Atlas
+N0251,Suupohjan Seutuverkko,AS201172,Узел RIPE Atlas
+N0252,Сеть AS20904,AS20904,Узел RIPE Atlas
+N0253,INFONET,AS8728,Узел RIPE Atlas
+N0254,Сеть AS16552,AS16552,Узел RIPE Atlas
+N0255,Tele2,AS1257,Узел RIPE Atlas
+N0256,Bahnhof,AS8473,Узел RIPE Atlas
+N0257,Сеть AS210422,AS210422,Узел RIPE Atlas
+N0258,GlobalConnect,AS12552,Узел RIPE Atlas
+N0259,Сеть AS51430,AS51430,Узел RIPE Atlas
+N0260,Сеть AS199087,AS199087,Узел RIPE Atlas
+N0261,Glesys,AS49282,Узел RIPE Atlas
+N0262,84 Grams,AS57630,Узел RIPE Atlas
+N0263,Сеть AS13170,AS13170,Узел RIPE Atlas
+N0264,Skhron,AS215467,Узел RIPE Atlas
+N0265,84 Grams,AS57630,Узел RIPE Atlas
+N0266,Hydro66,AS200675,Узел RIPE Atlas
+N0267,Lounea,AS39699,Узел RIPE Atlas
+N0268,Clearminds,AS205966,Узел RIPE Atlas
+N0269,CSC - Tieteen tietotekniikan keskus,AS1741,Узел RIPE Atlas
+N0270,Hetzner,,Не уточнено
+N0271,HostUp,,Не уточнено
+N0272,TakeHost,,Не уточнено
+N0273,SkyNet,,Не уточнено
+N0274,Veesp,,Не уточнено
+N0275,Sprinthost,,Не уточнено
+N0276,Timeweb,,Не уточнено
+N0277,Elisa,AS719,Узел RIPE Atlas
+N0278,Сеть AS203296,AS203296,Узел RIPE Atlas
+N0279,31173 Services,AS39351,Узел RIPE Atlas
+N0280,Сеть AS197564,AS197564,Узел RIPE Atlas
+N0281,Glesys,AS42708,Узел RIPE Atlas
+N0282,Richie,AS60354,Узел RIPE Atlas
+N0283,Сеть AS6667,AS6667,Узел RIPE Atlas
+N0284,Сеть AS8240,AS8240,Узел RIPE Atlas
+N0285,Telia,AS3249,Зонд RIPE Atlas
+N0286,Telia,AS3249,Зонд RIPE Atlas
+N0287,Oracle,AS31898,Зонд RIPE Atlas
+N0288,Play2Go,AS215439,Зонд RIPE Atlas
+N0289,Play2Go,AS215439,Зонд RIPE Atlas
+N0290,Сеть AS60415,AS60415,Зонд RIPE Atlas
+N0291,Bredband2,AS29518,Зонд RIPE Atlas
+N0292,Сеть AS43853,AS43853,Зонд RIPE Atlas
+N0293,Telia,AS3249,Зонд RIPE Atlas
+N0294,Сеть AS62024,AS62024,Зонд RIPE Atlas
+N0295,Сеть AS61189,AS61189,Зонд RIPE Atlas
+N0296,Telia,AS3301,Зонд RIPE Atlas
+N0297,Telia,AS3249,Зонд RIPE Atlas
+N0298,Сеть AS43893,AS43893,Зонд RIPE Atlas
+N0299,xTom,AS3214,Зонд RIPE Atlas
+N0300,CLOUD.DOG,AS198068,Зонд RIPE Atlas
+N0301,Сеть AS34622,AS34622,Зонд RIPE Atlas
+N0302,Skhron,AS215467,Зонд RIPE Atlas
+N0303,HostHatch,AS63473,Зонд RIPE Atlas
+N0304,OC NETWORKS,AS209693,Зонд RIPE Atlas
+N0305,No ACK Group,AS30893,Зонд RIPE Atlas
+N0306,Bahnhof,AS8473,Зонд RIPE Atlas
+N0307,Telia,AS1759,Зонд RIPE Atlas
+N0308,Akamai,AS63949,Зонд RIPE Atlas
+N0309,Akamai,AS63949,Зонд RIPE Atlas
+N0310,GLOBAL CONNECTIVITY SOLUTIONS,AS215540,Зонд RIPE Atlas
+N0311,Сеть AS16302,AS16302,Зонд RIPE Atlas
+N0312,Сеть AS33837,AS33837,Зонд RIPE Atlas
+N0313,Telenor,AS8434,Зонд RIPE Atlas
+N0314,DNA,AS16086,Зонд RIPE Atlas
+N0315,Obenet,AS3399,Зонд RIPE Atlas
+N0316,Bahnhof,AS8473,Зонд RIPE Atlas
+N0317,Telia,AS1759,Зонд RIPE Atlas
+N0318,INFONET,AS8728,Зонд RIPE Atlas
+N0319,PIN,AS44050,Зонд RIPE Atlas
+N0320,NetCrafters,AS203273,Зонд RIPE Atlas
+N0321,Сеть AS199133,AS199133,Зонд RIPE Atlas
+N0322,Сеть AS41745,AS41745,Зонд RIPE Atlas
+N0323,Bahnhof,AS8473,Зонд RIPE Atlas
+N0324,Bahnhof,AS8473,Зонд RIPE Atlas
+N0325,Сеть AS206170,AS206170,Зонд RIPE Atlas
+N0326,DNA,AS16086,Зонд RIPE Atlas
+N0327,Сеть AS51815,AS51815,Зонд RIPE Atlas
+N0328,Сеть AS49604,AS49604,Зонд RIPE Atlas
+N0329,Bahnhof,AS8473,Зонд RIPE Atlas
+N0330,Obenet,AS3399,Зонд RIPE Atlas
+N0331,Сеть AS206114,AS206114,Зонд RIPE Atlas
+N0332,Tele2,AS1257,Зонд RIPE Atlas
+N0333,GlobalConnect,AS12552,Зонд RIPE Atlas
+N0334,Сеть AS13189,AS13189,Зонд RIPE Atlas
+N0335,Сеть AS3327,AS3327,Зонд RIPE Atlas
+N0336,Сеть AS42532,AS42532,Зонд RIPE Atlas
+N0337,ExpressHost,AS197574,Зонд RIPE Atlas
+N0338,Skhron,AS215467,Зонд RIPE Atlas
+N0339,Сеть AS204779,AS204779,Зонд RIPE Atlas
+N0340,Aeza,AS210644,Зонд RIPE Atlas
+N0341,ExpressHost,AS197574,Зонд RIPE Atlas
+N0342,Сеть AS42532,AS42532,Зонд RIPE Atlas
+N0343,Kamatera,AS36007,Зонд RIPE Atlas
+N0344,Telia,AS1759,Зонд RIPE Atlas
+N0345,Сеть неизвестна,,Зонд RIPE Atlas
+N0346,Kamatera,AS36007,Зонд RIPE Atlas
+N0347,Сеть AS41745,AS41745,Зонд RIPE Atlas
+N0348,Telia,AS1759,Зонд RIPE Atlas
+N0349,Сеть AS213520,AS213520,Зонд RIPE Atlas
+N0350,Telia,AS1759,Зонд RIPE Atlas
+N0351,H2.Nexus,AS215730,Зонд RIPE Atlas
+N0352,Telia,AS1759,Зонд RIPE Atlas
+N0353,Сеть AS12381,AS12381,Зонд RIPE Atlas
+N0354,Telia,AS3249,Зонд RIPE Atlas
+N0355,Сеть AS48448,AS48448,Зонд RIPE Atlas
+N0356,Сеть AS42303,AS42303,Зонд RIPE Atlas
+N0357,Telia,AS3301,Зонд RIPE Atlas
+N0358,Сеть AS158,AS158,Зонд RIPE Atlas
+N0359,Telia,AS3301,Зонд RIPE Atlas
+N0360,Сеть AS39648,AS39648,Зонд RIPE Atlas
+N0361,Telia,AS1759,Зонд RIPE Atlas
+N0362,Alex Group,AS212165,Зонд RIPE Atlas
+N0363,Alex Group,AS212165,Зонд RIPE Atlas
+N0364,Play2Go,AS215439,Зонд RIPE Atlas
+N0365,Сеть AS3221,AS3221,Зонд RIPE Atlas
+N0366,Richie,AS60354,Зонд RIPE Atlas
+N0367,Suupohjan Seutuverkko,AS201172,Зонд RIPE Atlas
+N0368,Hetzner,AS24940,Зонд RIPE Atlas
+N0369,Hetzner,AS24940,Зонд RIPE Atlas
+N0370,DNA,AS16086,Зонд RIPE Atlas
+N0371,xTom,AS3214,Зонд RIPE Atlas
+N0372,Hetzner,AS24940,Зонд RIPE Atlas
+N0373,Clearminds,AS205966,Зонд RIPE Atlas
+N0374,Hetzner,AS24940,Зонд RIPE Atlas
+N0375,Hetzner,AS24940,Зонд RIPE Atlas
+N0376,Hetzner,AS24940,Зонд RIPE Atlas
+N0377,Hetzner,AS24940,Зонд RIPE Atlas
+N0378,Hetzner,AS24940,Зонд RIPE Atlas
+N0379,Hetzner,AS24940,Зонд RIPE Atlas
+N0380,Hetzner,AS24940,Зонд RIPE Atlas
+N0381,Hetzner,AS24940,Зонд RIPE Atlas
+N0382,Сеть AS33837,AS33837,Зонд RIPE Atlas
+N0383,Сеть AS60156,AS60156,Зонд RIPE Atlas
+N0384,Сеть AS12757,AS12757,Зонд RIPE Atlas
+N0385,Сеть AS214494,AS214494,Зонд RIPE Atlas
+N0386,Elisa,AS719,Зонд RIPE Atlas
+N0387,Сеть AS206125,AS206125,Зонд RIPE Atlas
+N0388,Elisa,AS719,Зонд RIPE Atlas
+N0389,SpaceWeb,AS44112,Зонд Globalping
+N0390,v4VM,AS204785,VPS / ВМ
+N0391,Hetzner,AS24940,VPS / ВМ
+N0392,NetCrafters,AS203273,Зонд Globalping
+N0393,Сеть AS15673,AS15673,Зонд RIPE Atlas
+N0394,Сеть AS8774,AS8774,Зонд RIPE Atlas
+N0395,Сеть AS47236,AS47236,Зонд RIPE Atlas
+N0396,Сеть AS42387,AS42387,Зонд RIPE Atlas
+N0397,BlueVPS,AS62005,Зонд RIPE Atlas
+N0398,Elisa,AS719,Зонд RIPE Atlas
+N0399,Hetzner,AS24940,Зонд RIPE Atlas
+N0400,DNA,AS16086,Зонд RIPE Atlas
+N0401,Hetzner,AS24940,Зонд RIPE Atlas
+N0402,Hetzner,AS24940,Зонд RIPE Atlas
+N0403,UpCloud,AS202053,Зонд RIPE Atlas
+N0404,Tet,AS12578,Зонд RIPE Atlas
+N0405,Tele2,AS1257,Зонд RIPE Atlas
+N0406,Elisa,AS2586,Зонд RIPE Atlas
+N0407,Hetzner,AS24940,Зонд RIPE Atlas
+N0408,Telia,AS3301,Зонд RIPE Atlas
+N0409,Сеть AS7578,AS7578,Зонд RIPE Atlas
+N0410,Hetzner,AS24940,Зонд RIPE Atlas
+N0411,Сеть AS199508,AS199508,Зонд RIPE Atlas
+N0412,Aeza,AS210644,Зонд RIPE Atlas
+N0413,Hetzner,AS24940,Зонд RIPE Atlas
+N0414,Сеть AS20626,AS20626,Зонд RIPE Atlas
+N0415,Hetzner,AS24940,Зонд RIPE Atlas
+N0416,Hetzner,AS24940,Зонд RIPE Atlas
+N0417,Сеть AS43513,AS43513,Зонд RIPE Atlas
+N0418,Bahnhof,AS8473,Зонд RIPE Atlas
+N0419,Elisa,AS719,Зонд RIPE Atlas
+N0420,Сеть AS204779,AS204779,Зонд RIPE Atlas
+N0421,Сеть AS204779,AS204779,Зонд RIPE Atlas
+N0422,Elisa,AS719,Зонд RIPE Atlas
+N0423,Lounea,AS39699,Зонд RIPE Atlas
+N0424,Сеть AS213269,AS213269,Зонд RIPE Atlas
+N0425,Suupohjan Seutuverkko,AS201172,Зонд RIPE Atlas
+N0426,Pirkan Opiskelija-asunnot,AS39484,Зонд RIPE Atlas
+N0427,Telia,AS1759,Зонд RIPE Atlas
+N0428,Telia,AS1759,Зонд RIPE Atlas
+N0429,Glesys,AS42708,Зонд RIPE Atlas
+N0430,Elisa,AS719,Зонд RIPE Atlas
+N0431,Elisa,AS719,Зонд RIPE Atlas
+N0432,Hetzner,AS24940,Зонд RIPE Atlas
+N0433,Elisa,AS719,Зонд RIPE Atlas
+N0434,DNA,AS16086,Зонд RIPE Atlas
+N0435,Сеть AS42885,AS42885,Зонд RIPE Atlas
+N0436,Сеть AS51319,AS51319,Зонд RIPE Atlas
+N0437,CSC - Tieteen tietotekniikan keskus,AS1741,Зонд RIPE Atlas
+N0438,Сеть неизвестна,,Зонд RIPE Atlas
+N0439,Elisa,AS719,Зонд RIPE Atlas
+N0440,Elisa,AS719,Зонд RIPE Atlas
+N0441,Bahnhof,AS8473,Зонд RIPE Atlas
+N0442,Hydro66,AS200675,Зонд RIPE Atlas
+N0443,Сеть AS41424,AS41424,Зонд RIPE Atlas
+N0444,Elisa,AS719,Зонд RIPE Atlas
+N0445,Сеть AS198024,AS198024,Зонд RIPE Atlas
+N0446,Сеть AS51728,AS51728,Зонд RIPE Atlas
+N0447,Сеть AS204779,AS204779,Зонд RIPE Atlas
+N0448,Сеть AS203296,AS203296,Зонд RIPE Atlas
+N0449,Сеть AS8829,AS8829,Зонд RIPE Atlas
+N0450,Elisa,AS719,Зонд RIPE Atlas
+N0451,Сеть AS42885,AS42885,Зонд RIPE Atlas
+N0452,Elisa,AS719,Зонд RIPE Atlas
+N0453,Telia,AS1759,Зонд RIPE Atlas
+N0454,Elisa,AS719,Зонд RIPE Atlas
+N0455,Elisa,AS719,Зонд RIPE Atlas
+N0456,Elisa,AS719,Зонд RIPE Atlas
+N0457,Elisa,AS719,Зонд RIPE Atlas
+N0458,Tele2,AS1257,Зонд RIPE Atlas
+N0459,Сеть AS28854,AS28854,Зонд RIPE Atlas
+N0460,Elisa,AS719,Зонд RIPE Atlas
+N0461,Сеть AS203602,AS203602,Зонд RIPE Atlas
+N0462,Elisa,AS719,Зонд RIPE Atlas
+N0463,Сеть AS196655,AS196655,Зонд RIPE Atlas
+N0464,BALTICOM,AS24651,Зонд RIPE Atlas
+N0465,Elisa,AS719,Зонд RIPE Atlas
+N0466,Сеть AS198859,AS198859,Зонд RIPE Atlas
+N0467,Сеть AS51728,AS51728,Зонд RIPE Atlas
+N0468,Telia,AS1759,Зонд RIPE Atlas
+N0469,Сеть AS58340,AS58340,Зонд RIPE Atlas
+N0470,Сеть AS50821,AS50821,Зонд RIPE Atlas
+N0471,Сеть AS207041,AS207041,Зонд RIPE Atlas
+N0472,Сеть AS16302,AS16302,Зонд RIPE Atlas
+N0473,CSC - Tieteen tietotekniikan keskus,AS1741,Зонд RIPE Atlas
+N0474,Elisa,AS719,Зонд RIPE Atlas
+N0475,Сеть AS202246,AS202246,Зонд RIPE Atlas
+N0476,Elisa,AS2586,Зонд RIPE Atlas
+N0477,Elisa,AS2586,Зонд RIPE Atlas
+N0478,Сеть AS43161,AS43161,Зонд RIPE Atlas
+N0479,DNA,AS16086,Зонд RIPE Atlas
+N0480,Elisa,AS719,Зонд RIPE Atlas
+N0481,Сеть AS48798,AS48798,Зонд RIPE Atlas
+N0482,Cherry Servers,AS16125,Зонд RIPE Atlas
+N0483,Latvijas Mobilais Telefons,AS24921,Зонд RIPE Atlas
+N0484,Glesys,AS42708,Зонд RIPE Atlas
+N0485,Bahnhof,AS8473,Зонд RIPE Atlas
+N0486,Telia,AS3301,Зонд RIPE Atlas
+N0487,Amazon,AS16509,Зонд RIPE Atlas
+N0488,Сеть AS5518,AS5518,Зонд RIPE Atlas
+N0489,Melbikomas,AS56630,Зонд RIPE Atlas
+N0490,Amazon,AS16509,Зонд RIPE Atlas
+N0491,Glesys,AS49282,Зонд RIPE Atlas
+N0492,Bahnhof,AS8473,Зонд RIPE Atlas
+N0493,Сеть AS199656,AS199656,Зонд RIPE Atlas
+N0494,Сеть AS58317,AS58317,Зонд RIPE Atlas
+N0495,Baxet,AS26383,Зонд RIPE Atlas
+N0496,GlobalConnect,AS12552,Зонд RIPE Atlas
+N0497,Сеть AS20626,AS20626,Зонд RIPE Atlas
+N0498,Play2Go,AS215439,Зонд RIPE Atlas
+N0499,Сеть AS62179,AS62179,Зонд RIPE Atlas
+N0500,Telenor,AS33885,Зонд RIPE Atlas
+N0501,No ACK Group,AS30893,Зонд RIPE Atlas
+N0502,Telia,AS3301,Зонд RIPE Atlas
+N0503,M247,AS9009,Зонд RIPE Atlas
+N0504,Bahnhof,AS8473,Зонд RIPE Atlas
+N0505,Tele2,AS1257,Зонд RIPE Atlas
+N0506,Сеть неизвестна,,Зонд RIPE Atlas
+N0507,HostUp,AS214640,Зонд RIPE Atlas
+N0508,GlobalConnect,AS12552,Зонд RIPE Atlas
+N0509,BALTICOM,AS24651,Зонд RIPE Atlas
+N0510,Bahnhof,AS8473,Зонд RIPE Atlas
+N0511,Bahnhof,AS8473,Зонд RIPE Atlas
+N0512,Сеть AS16117,AS16117,Зонд RIPE Atlas
+N0513,DNA,AS16086,Зонд RIPE Atlas
+N0514,Tele2,AS1257,Зонд RIPE Atlas
+N0515,Bahnhof,AS8473,Зонд RIPE Atlas
+N0516,Сеть AS64449,AS64449,Зонд RIPE Atlas
+N0517,Obenet,AS3399,Зонд RIPE Atlas
+N0518,Bahnhof,AS8473,Зонд RIPE Atlas
+N0519,Obenet,AS3399,Зонд RIPE Atlas
+N0520,Tele2,AS1257,Зонд RIPE Atlas
+N0521,Bahnhof,AS8473,Зонд RIPE Atlas
+N0522,DNA,AS16086,Зонд RIPE Atlas
+N0523,Tele2,AS1257,Зонд RIPE Atlas
+N0524,Obehosting,AS42675,Зонд RIPE Atlas
+N0525,Сеть AS1653,AS1653,Зонд RIPE Atlas
+N0526,Сеть неизвестна,,Зонд RIPE Atlas
+N0527,Glesys,AS42708,Зонд RIPE Atlas
+N0528,Tele2,AS1257,Зонд RIPE Atlas
+N0529,Bahnhof,AS8473,Зонд RIPE Atlas
+N0530,Bahnhof,AS8473,Зонд RIPE Atlas
+N0531,Сеть AS13189,AS13189,Зонд RIPE Atlas
+N0532,Obenet,AS3399,Зонд RIPE Atlas
+N0533,Tet,AS12578,Зонд RIPE Atlas
+N0534,Telenor,AS8434,Зонд RIPE Atlas
+N0535,Сеть AS210140,AS210140,Зонд RIPE Atlas
+N0536,Tet,AS12578,Зонд RIPE Atlas
+N0537,Сеть AS209659,AS209659,Зонд RIPE Atlas
+N0538,Сеть неизвестна,,Зонд RIPE Atlas
+N0539,Bahnhof,AS8473,Зонд RIPE Atlas
+N0540,Tele2,AS1257,Зонд RIPE Atlas
+N0541,Telenor,AS8434,Зонд RIPE Atlas
+N0542,Сеть неизвестна,,Зонд RIPE Atlas
+N0543,Telenor,AS8434,Зонд RIPE Atlas
+N0544,Telenor,AS8434,Зонд RIPE Atlas
+N0545,Сеть AS43065,AS43065,Зонд RIPE Atlas
+N0546,Сеть AS51519,AS51519,Зонд RIPE Atlas
+N0547,Bahnhof,AS8473,Зонд RIPE Atlas
+N0548,Сеть AS28854,AS28854,Зонд RIPE Atlas
+N0549,Telia,AS3301,Зонд RIPE Atlas
+N0550,Сеть AS48942,AS48942,Зонд RIPE Atlas
+N0551,Tet,AS12578,Зонд RIPE Atlas
+N0552,Obenet,AS3399,Зонд RIPE Atlas
+N0553,Сеть AS47814,AS47814,Зонд RIPE Atlas
+N0554,Castlegem,AS34689,Зонд RIPE Atlas
+N0555,Hostinger,AS47583,Зонд RIPE Atlas
+N0556,Snowd Security,AS213459,Зонд RIPE Atlas
+N0557,Latvijas Mobilais Telefons,AS24921,Зонд RIPE Atlas
+N0558,Tele2,AS1257,Зонд RIPE Atlas
+N0559,Сеть AS15419,AS15419,Узел RIPE Atlas
+N0560,Obenet,AS3399,Зонд RIPE Atlas
+N0561,Vultr,AS20473,Зонд RIPE Atlas
+N0562,Сеть AS57084,AS57084,Зонд RIPE Atlas
+N0563,Bahnhof,AS8473,Зонд RIPE Atlas
+N0564,DNA,AS16086,Зонд RIPE Atlas
+N0565,Сеть AS49866,AS49866,Зонд RIPE Atlas
+N0566,Сеть AS56588,AS56588,Зонд RIPE Atlas
+N0567,Bahnhof,AS8473,Зонд RIPE Atlas
+N0568,Bahnhof,AS8473,Зонд RIPE Atlas
+N0569,Telia,AS3301,Зонд RIPE Atlas
+N0570,Bahnhof,AS8473,Зонд RIPE Atlas
+N0571,Сеть AS204847,AS204847,Зонд RIPE Atlas
+N0572,Internetport Sweden,AS49770,Зонд RIPE Atlas
+N0573,Telia,AS3301,Зонд RIPE Atlas
+N0574,Telenor,AS33885,Зонд RIPE Atlas
+N0575,Bahnhof,AS8473,Зонд RIPE Atlas
+N0576,Obenet,AS3399,Зонд RIPE Atlas
+N0577,Сеть AS35706,AS35706,Зонд RIPE Atlas
+N0578,Telia,AS3301,Зонд RIPE Atlas
+N0579,INFONET,AS8728,Зонд RIPE Atlas
+N0580,Telia,AS3301,Зонд RIPE Atlas
+N0581,Bredband2,AS29518,Зонд RIPE Atlas
+N0582,Сеть AS34622,AS34622,Зонд RIPE Atlas
+N0583,Telenor,AS8434,Зонд RIPE Atlas
+N0584,Telia,AS3301,Зонд RIPE Atlas
+N0585,Telia,AS3301,Зонд RIPE Atlas
+N0586,Telia,AS3301,Зонд RIPE Atlas
+N0587,Сеть AS51519,AS51519,Зонд RIPE Atlas
+N0588,Сеть AS50821,AS50821,Зонд RIPE Atlas
+N0589,Сеть неизвестна,,Зонд RIPE Atlas
+N0590,Сеть AS51929,AS51929,Зонд RIPE Atlas
+N0591,Telia,AS3301,Зонд RIPE Atlas
+N0592,Telia,AS3301,Зонд RIPE Atlas
+N0593,Telia,AS3301,Зонд RIPE Atlas
+N0594,Сеть AS34244,AS34244,Зонд RIPE Atlas
+N0595,Bahnhof,AS8473,Зонд RIPE Atlas
+N0596,Telia,AS3301,Зонд RIPE Atlas
+N0597,Hetzner,AS24940,Зонд RIPE Atlas
+N0598,Hetzner,AS24940,Зонд RIPE Atlas
+N0599,Hetzner,AS24940,Зонд RIPE Atlas
+N0600,Hetzner,AS24940,Зонд RIPE Atlas
+N0601,Hetzner,AS24940,Зонд RIPE Atlas
+N0602,Hetzner,AS24940,Зонд RIPE Atlas
+N0603,Hetzner,AS24940,Зонд RIPE Atlas
+N0604,Hetzner,AS24940,Зонд RIPE Atlas
+N0605,Hetzner,AS24940,Зонд RIPE Atlas
+N0606,Obenet,AS3399,Зонд RIPE Atlas
+N0607,Hetzner,AS24940,Зонд RIPE Atlas
+N0608,Hetzner,AS24940,Зонд RIPE Atlas
+N0609,Hetzner,AS24940,Зонд RIPE Atlas
+N0610,Hetzner,AS24940,Зонд RIPE Atlas
+N0611,Hetzner,AS24940,Зонд RIPE Atlas
+N0612,Hetzner,AS24940,Зонд RIPE Atlas
+N0613,Hetzner,AS24940,Зонд RIPE Atlas
+N0614,Hetzner,AS24940,Зонд RIPE Atlas
+N0615,Hetzner,AS24940,Зонд RIPE Atlas
+N0616,Hetzner,AS24940,Зонд RIPE Atlas
+N0617,Hetzner,AS24940,Зонд RIPE Atlas
+N0618,Hetzner,AS24940,Зонд RIPE Atlas
+N0619,Hetzner,AS24940,Зонд RIPE Atlas
+N0620,Hetzner,AS24940,Зонд RIPE Atlas
+N0621,Hetzner,AS24940,Зонд RIPE Atlas
+N0622,Hetzner,AS24940,Зонд RIPE Atlas
+N0623,Hetzner,AS24940,Зонд RIPE Atlas
+N0624,Hetzner,AS24940,Зонд RIPE Atlas
+N0625,Hetzner,AS24940,Зонд RIPE Atlas
+N0626,Hetzner,AS24940,Зонд RIPE Atlas
+N0627,Hetzner,AS24940,Зонд RIPE Atlas
+N0628,Hetzner,AS24940,Зонд RIPE Atlas
+N0629,Hetzner,AS24940,Зонд RIPE Atlas
+N0630,Hetzner,AS24940,Зонд RIPE Atlas
+N0631,Hetzner,AS24940,Зонд RIPE Atlas
+N0632,Hetzner,AS24940,Зонд RIPE Atlas
+N0633,Hetzner,AS24940,Зонд RIPE Atlas
+N0634,DNA,AS16086,Зонд RIPE Atlas
+N0635,CSC - Tieteen tietotekniikan keskus,AS1741,Зонд RIPE Atlas
+N0636,Telia,AS1759,Зонд RIPE Atlas
+N0637,DNA,AS16086,Зонд RIPE Atlas
+N0638,Сеть неизвестна,,Зонд RIPE Atlas
+N0639,Сеть AS50821,AS50821,Зонд RIPE Atlas
+N0640,Telenor,AS8434,Зонд RIPE Atlas
+N0641,Telia,AS3301,Зонд RIPE Atlas
+N0642,Bahnhof,AS8473,Зонд RIPE Atlas
+N0643,SweHosting,AS208453,Зонд RIPE Atlas
+N0644,Bahnhof,AS8473,Зонд RIPE Atlas
+N0645,Telenor,AS8434,Зонд RIPE Atlas
+N0646,Vultr,AS20473,Зонд RIPE Atlas
+N0647,Internetport Sweden,AS49770,Зонд RIPE Atlas
+N0648,IncogNET,AS40663,Зонд RIPE Atlas
+N0649,Hydro66,AS200675,Зонд RIPE Atlas
+N0650,Lounea,AS39699,Зонд RIPE Atlas
+N0651,Telia,AS3301,Зонд RIPE Atlas
+N0652,Glesys,AS42708,Зонд RIPE Atlas
+N0653,Obenet,AS3399,Зонд RIPE Atlas
+N0654,Play2Go,AS215439,Зонд RIPE Atlas
+N0655,Telenor,AS8434,Зонд RIPE Atlas
+N0656,Сеть AS13194,AS13194,Зонд RIPE Atlas
+N0657,Telia,AS3301,Зонд RIPE Atlas
+N0658,Obenet,AS3399,Зонд RIPE Atlas
+N0659,Telia,AS3301,Зонд RIPE Atlas
+N0660,Telenor,AS8434,Зонд RIPE Atlas
+N0661,Telia,AS3301,Зонд RIPE Atlas
+N0662,Telia,AS3301,Зонд RIPE Atlas
+N0663,Telia,AS3301,Зонд RIPE Atlas
+N0664,Telia,AS3301,Зонд RIPE Atlas
+N0665,Сеть AS42695,AS42695,Зонд RIPE Atlas
+N0666,Bahnhof,AS8473,Зонд RIPE Atlas
+N0667,Bahnhof,AS8473,Зонд RIPE Atlas
+N0668,Bahnhof,AS8473,Зонд RIPE Atlas
+N0669,Сеть AS207825,AS207825,Зонд RIPE Atlas
+N0670,Сеть AS42303,AS42303,Зонд RIPE Atlas
+N0671,Сеть неизвестна,,Зонд RIPE Atlas
+N0672,Bredband2,AS29518,Зонд RIPE Atlas
+N0673,Bahnhof,AS8473,Зонд RIPE Atlas
+N0674,Telenor,AS33885,Зонд RIPE Atlas
+N0675,Сеть AS12993,AS12993,Зонд RIPE Atlas
+N0676,DNA,AS16086,Зонд RIPE Atlas
+N0677,Glesys,AS42708,Зонд RIPE Atlas
+N0678,Vultr,AS20473,Зонд RIPE Atlas
+N0679,CSC - Tieteen tietotekniikan keskus,AS1741,Зонд RIPE Atlas
+N0680,DNA,AS16086,Зонд RIPE Atlas
+N0681,DNA,AS16086,Зонд RIPE Atlas
+N0682,Сеть AS1926,AS1926,Зонд RIPE Atlas
+N0683,Сеть AS42252,AS42252,Зонд RIPE Atlas
+N0684,Сеть AS16302,AS16302,Зонд RIPE Atlas
+N0685,Сеть AS16302,AS16302,Зонд RIPE Atlas
+N0686,DNA,AS16086,Зонд RIPE Atlas
+N0687,Сеть AS13194,AS13194,Зонд RIPE Atlas
+N0688,Delska,AS201201,Зонд RIPE Atlas
+N0689,Сеть AS21412,AS21412,Зонд RIPE Atlas
+N0690,Сеть AS21412,AS21412,Зонд RIPE Atlas
+N0691,Solid Systems,AS399275,Зонд RIPE Atlas
+N0692,Сеть AS20910,AS20910,Зонд RIPE Atlas
+N0693,Сеть AS13194,AS13194,Зонд RIPE Atlas
+N0694,Сеть AS24877,AS24877,Зонд RIPE Atlas
+N0695,Сеть AS21412,AS21412,Зонд RIPE Atlas
+N0696,Сеть AS21412,AS21412,Зонд RIPE Atlas
+N0697,Сеть AS13194,AS13194,Зонд RIPE Atlas
+N0698,Tet,AS12578,Зонд RIPE Atlas
+N0699,Сеть AS25406,AS25406,Узел RIPE Atlas
+N0700,Сеть AS25406,AS25406,Зонд RIPE Atlas
+N0701,Telia,AS3301,Зонд RIPE Atlas
+N0702,Bahnhof,AS8473,Зонд RIPE Atlas
+N0703,GlobalConnect,AS12552,Зонд RIPE Atlas
+N0704,Glesys,AS42708,Зонд RIPE Atlas
+N0705,Bahnhof,AS8473,Зонд RIPE Atlas
+N0706,84 Grams,AS57630,Зонд RIPE Atlas
+N0707,Сеть AS202246,AS202246,Зонд RIPE Atlas
+N0708,Elisa,AS2586,Зонд RIPE Atlas
+N0709,DNA,AS16086,Зонд RIPE Atlas
+N0710,Сеть AS41745,AS41745,Зонд RIPE Atlas
+N0711,Сеть AS41745,AS41745,Зонд RIPE Atlas
+N0712,Penkiu kontinentu komunikaciju centras,AS21211,Зонд RIPE Atlas
+N0713,Elisa,AS719,Зонд RIPE Atlas
+N0714,Сеть AS56588,AS56588,Зонд RIPE Atlas
+N0715,Сеть AS24589,AS24589,Зонд RIPE Atlas
+N0716,CSC - Tieteen tietotekniikan keskus,AS1741,Зонд RIPE Atlas
+N0717,Telia,AS1759,Зонд RIPE Atlas
+N0718,DNA,AS16086,Зонд RIPE Atlas
+N0719,Telia,AS1759,Зонд RIPE Atlas
+N0720,Сеть AS51691,AS51691,Зонд RIPE Atlas
+N0721,Obenet,AS3399,Зонд RIPE Atlas
+N0722,Tele2,AS1257,Зонд RIPE Atlas
+N0723,Сеть AS15980,AS15980,Зонд RIPE Atlas
+N0724,Telia,AS3301,Зонд RIPE Atlas
+N0725,Space Exploration Technologies,AS14593,Зонд RIPE Atlas
+N0726,CLOUD.DOG,AS198068,Зонд RIPE Atlas
+N0727,Telenor,AS8434,Зонд RIPE Atlas
+N0728,Сеть AS3221,AS3221,Зонд RIPE Atlas
+N0729,Latvijas Mobilais Telefons,AS24921,Зонд RIPE Atlas
+N0730,Сеть неизвестна,,Зонд RIPE Atlas
+N0731,VDSka,AS50053,Зонд RIPE Atlas
+N0732,Telenor,AS8434,Зонд RIPE Atlas
+N0733,Сеть AS43700,AS43700,Зонд RIPE Atlas
+N0734,Сеть AS50979,AS50979,Зонд RIPE Atlas
+N0735,Сеть AS20846,AS20846,Зонд RIPE Atlas
+N0736,Baxet,AS26383,Зонд RIPE Atlas
+N0737,Сеть AS13189,AS13189,Зонд RIPE Atlas
+N0738,Telia,AS8764,Зонд RIPE Atlas
+N0739,Latvijas Mobilais Telefons,AS24921,Узел RIPE Atlas
+N0740,Bacloud,AS61272,Зонд RIPE Atlas
+N0741,Сеть AS15440,AS15440,Узел RIPE Atlas
+N0742,HostSlim,AS207083,Зонд RIPE Atlas
+N0743,Сеть неизвестна,,Зонд RIPE Atlas
+N0744,Сеть AS202935,AS202935,Узел RIPE Atlas
+N0745,DNA,AS16086,Зонд RIPE Atlas
+N0746,Institute of Mathematics and Computer Science of Univer,AS5538,Зонд RIPE Atlas
+N0747,Telia,AS8764,Зонд RIPE Atlas
+N0748,Cherry Servers,AS16125,Узел RIPE Atlas
+N0749,Ростелеком Облако,,Не уточнено
+N0750,МегаФон,,Не уточнено
+N0751,Hetzner,,VPS / ВМ
+N0752,HostUp,,VPS / ВМ
+N0753,TakeHost,,VPS / ВМ
+N0754,ЭР-Телеком,,Не уточнено
+N0755,ЭР-Телеком,,Не уточнено
+N0756,Площадка Петербурга,,Не уточнено
+N0757,Площадка Петербурга,,Не уточнено
+N0758,Площадка Петербурга,,Не уточнено
+N0759,Площадка Петербурга,,Не уточнено
+N0760,Сеть неизвестна,,Не уточнено
+N0761,Сеть неизвестна,,Не уточнено
+N0762,Сеть неизвестна,,Не уточнено
+N0763,Сеть неизвестна,,Не уточнено
+N0764,Сеть неизвестна,,Не уточнено
+N0765,Сеть неизвестна,,Не уточнено
+N0766,Сеть неизвестна,,Не уточнено
+N0767,Сеть неизвестна,,Не уточнено
+N0768,Sprinthost,,Не уточнено
+N0769,Selectel,,Не уточнено
+N0770,Selectel,,Не уточнено
+N0771,Selectel,,Не уточнено
+N0772,МегаФон,,Мобильная сеть
+N0773,Ростелеком Облако,,Не уточнено
+N0774,Citytelecom,AS28762,Не уточнено
+N0775,EDIS Global,AS57169,Не уточнено
+N0776,Miran,AS41722,Не уточнено
+N0777,Timeweb,AS9123,Не уточнено
+N0778,Veesp,AS43317,Не уточнено
+N0779,Сеть неизвестна,,Не уточнено
+N0780,Ростелеком,,Зонд доступа
+N0781,RIPE Atlas,,Зонд RIPE Atlas
+N0782,Сеть неизвестна,,Не уточнено
+N0783,Сеть неизвестна,,Не уточнено
+N0784,Сеть неизвестна,,Не уточнено
+N0785,Сеть неизвестна,,Не уточнено
+N0786,Зуммер,,Тестовый узел
+N0787,Hetzner,,Не уточнено
+N0788,Selectel,,VPS / ВМ
+N0789,Cloudrix,,Не уточнено
+N0790,TakeHost,,Не уточнено
+N0791,TakeHost,,Не уточнено
+N0792,ExpressHost,,Не уточнено
+N0793,1Cent,,Не уточнено
+N0794,Hetzner,,Не уточнено
+N0795,Hetzner,,Не уточнено
+N0796,Selectel,AS49505,VPS / ВМ
+N0797,Hetzner,,Не уточнено
+N0798,Билайн,,Тестовый узел
+N0799,Билайн,,Тестовый узел
+N0800,Hetzner,,Не уточнено
+N0801,1Cent,AS209693,VPS / ВМ
+N0802,Сеть неизвестна,,Не уточнено
+N0803,Сеть неизвестна,,Не уточнено
+N0804,Сеть неизвестна,,Не уточнено
+N0805,Сеть неизвестна,,Не уточнено
+N0806,Зуммер,,Тестовый узел
+N0807,Сеть неизвестна,,Не уточнено
+N0808,ПортТелеком,,Не уточнено
+N0809,SkyNet,,Не уточнено
+N0810,Veesp,,Не уточнено
+N0811,V.PS,,Не уточнено
+N0812,ЭР-Телеком,,Не уточнено
+N0813,SVYAZ,,Не уточнено
+N0814,Aeza,,Не уточнено
+N0815,Miran,,Не уточнено
+N0816,Misaka,,Не уточнено
+N0817,Сеть неизвестна,,Не уточнено
+N0818,Сеть неизвестна,,Не уточнено
+N0819,Сеть неизвестна,,Не уточнено
+N0820,Сеть неизвестна,,Не уточнено
+N0821,Сеть неизвестна,,Не уточнено
+N0822,Сеть неизвестна,,Не уточнено
+N0823,Сеть неизвестна,,Не уточнено
+N0824,Сеть неизвестна,,Не уточнено
+N0825,Сеть неизвестна,,Не уточнено
+N0826,Сеть неизвестна,,Не уточнено
+N0827,Cloud.ru,AS208677,VPS / ВМ
+N0828,Сеть AS50512,AS50512,Зонд RIPE Atlas
+N0829,Сеть AS42842,AS42842,Зонд RIPE Atlas
+N0830,Сеть AS50512,AS50512,Зонд RIPE Atlas
+N0831,Сеть AS47379,AS47379,Зонд RIPE Atlas
+N0832,Сеть AS47379,AS47379,Зонд RIPE Atlas
+N0833,Сеть AS25159,AS25159,Зонд RIPE Atlas
+N0834,Сеть AS25159,AS25159,Зонд RIPE Atlas
+N0835,Сеть AS201285,AS201285,Зонд RIPE Atlas
+N0836,Selectel,AS49505,VPS / ВМ
+N0837,Selectel,,VPS / ВМ
+N0838,Hetzner,AS24940,Не уточнено
+N0839,Datacheap,AS16262,Не уточнено
+N0840,Packet Loss,AS202831,Не уточнено
+N0841,TIME-HOST,AS212913,Не уточнено
+N0842,IOT,AS29182,Не уточнено
+N0843,Hosting technology,AS48282,Не уточнено
+N0844,HOSTKEY,AS50867,Не уточнено
+N0845,EDIS Global,AS57169,Не уточнено
+N0846,Сеть AS64439,AS64439,Не уточнено
+N0847,FastVPS,AS200487,Не уточнено
+N0848,Alex Group,AS212165,Не уточнено
+N0849,H2.Nexus,AS215730,Не уточнено
+N0850,Aeza,AS216246,Не уточнено
+N0851,New Hosting Technologies,AS216334,Не уточнено
+N0852,PIN,AS216368,Не уточнено
+N0853,Citytelecom,AS28762,Не уточнено
+N0854,Sprinthost,AS35278,Не уточнено
+N0855,SkyNet,AS35807,Не уточнено
+N0856,Miran,AS41722,Не уточнено
+N0857,ЭР-Телеком,AS41733,Не уточнено
+N0858,Veesp,AS43317,Не уточнено
+N0859,Selectel,AS49505,Не уточнено
+N0860,ЭР-Телеком,AS51570,Не уточнено
+N0861,EDIS Global,AS57169,Не уточнено
+N0862,Citytelecom,,Не уточнено
+N0863,EDIS Global,,Не уточнено
+N0864,Alex Group,,Не уточнено
+N0865,H2.Nexus,,Не уточнено
+N0866,New Hosting Technologies,,Не уточнено
+N0867,PIN,,Не уточнено
+N0868,BaikalWestCom,,Не уточнено
+N0869,Владлинк,,Не уточнено
+N0870,EdgeCenter,AS210756,Не уточнено
+N0871,ДВФУ,,Не уточнено
+N0872,Подряд,,Не уточнено
+N0873,Ростелеком,,Не уточнено
+N0874,Зонд доступа,,Не уточнено
+N0875,Зонд доступа,,Не уточнено
+N0876,Сеть неизвестна,,Не уточнено
+N0877,Сеть неизвестна,,Не уточнено
+N0878,Сеть неизвестна,,Не уточнено
+N0879,Зонд доступа,,Не уточнено
+N0880,Публичный зонд,,Не уточнено
+N0881,Hetzner,AS24940,VPS / ВМ
+N0882,Cloudrix,,Не уточнено
+N0883,Selectel,AS49505,VPS / ВМ
+N0884,Selectel,AS49505,VPS / ВМ
+N0885,Sprinthost,AS44559,VPS / ВМ
+N0886,HostUp,,Не уточнено
+N0887,TakeHost,,Не уточнено
+N0888,SkyNet,AS35807,Зонд RIPE Atlas
+N0889,SkyNet,,Зонд Globalping
+N0890,ЭР-Телеком,,Зонд Globalping
+N0891,Узел хостинга,,Не уточнено
+N0892,Зуммер,,Тестовый узел
+N0893,Зуммер,,Тестовый узел
+N0894,EdgeCenter,,Тестовый узел
+N0895,EdgeCenter,,Тестовый узел
+N0896,EdgeCenter,,Тестовый узел
+N0897,KazNetCom,,Тестовый узел
+N0898,ExpressHost,,Не уточнено
+N0899,Сеть неизвестна,,Не уточнено
+N0900,Сеть неизвестна,,Не уточнено
+N0901,Сеть неизвестна,,Не уточнено
+N0902,Сеть неизвестна,,Не уточнено
+N0903,Avantel,,Не уточнено
+N0904,Avantel,,Не уточнено
+N0905,Билайн,,Не уточнено
+N0906,НИКС,,Не уточнено
+N0907,Selectel,AS49505,VPS / ВМ
+N0908,Сеть неизвестна,,Не уточнено
+N0909,Сеть неизвестна,,Не уточнено
+N0910,Сеть неизвестна,,Не уточнено
+N0911,Сеть неизвестна,,Не уточнено
+N0912,Сеть неизвестна,,Не уточнено
+N0913,Сеть неизвестна,,Не уточнено
+N0914,Сеть неизвестна,,Не уточнено
+N0915,Сеть неизвестна,,Не уточнено
+N0916,Сеть неизвестна,,Не уточнено
+N0917,Сеть неизвестна,,Не уточнено
+N0918,Сеть неизвестна,,Не уточнено
+N0919,Казахтелеком,,Не уточнено
+N0920,SMARTNET TOO,,Не уточнено
+N0921,NLS Kazakhstan,,Не уточнено
+N0922,Selectel,AS49505,VPS / ВМ
+N0923,Selectel,AS49505,VPS / ВМ
+N0924,Hetzner,AS24940,VPS / ВМ
+N0925,TakeHost,,Не уточнено
+N0926,Ростелеком,AS12389,Зонд RIPE Atlas
+N0927,Ростелеком,AS12389,Зонд RIPE Atlas
+N0928,МТС,AS8359,Зонд RIPE Atlas
+N0929,Selectel,AS49505,Узел RIPE Atlas
+N0930,Selectel,AS49505,Зонд RIPE Atlas
+N0931,Selectel,AS50340,Зонд RIPE Atlas
+N0932,Miran,AS41722,Зонд RIPE Atlas
+N0933,Newserverlife,,Не уточнено
+N0934,Selectel,AS49505,VPS / ВМ
+N0935,Selectel,AS49505,VPS / ВМ
+N0936,Selectel,AS49505,VPS / ВМ
+N0937,Sprinthost,AS44559,VPS / ВМ
+N0938,IT-Region,AS43966,Зонд RIPE Atlas
+N0939,IT-Region,AS43966,Зонд RIPE Atlas
+N0940,Сеть неизвестна,,Не уточнено
+N0941,Сеть неизвестна,,Не уточнено
+N0942,Сеть неизвестна,,Не уточнено
+N0943,Hetzner,,Не уточнено
+N0944,OVHcloud,,Не уточнено
+N0945,Сеть неизвестна,,Не уточнено
+N0946,Сеть неизвестна,,Не уточнено
+N0947,Liner,AS42765,Зонд RIPE Atlas
+N0948,Liner,AS42765,Зонд RIPE Atlas
+N0949,SkyNet,AS35807,Зонд RIPE Atlas
+N0950,Sprinthost,AS35278,Зонд RIPE Atlas
+N0951,Veesp,AS43317,Узел RIPE Atlas
+N0952,Misaka,AS57578,Узел RIPE Atlas
+N0953,PIN,AS44050,Узел RIPE Atlas
+N0954,Сеть AS207952,AS207952,Зонд RIPE Atlas
+N0955,IT-Region,AS43966,Зонд RIPE Atlas
+N0956,IMAQLIQ,AS12555,Зонд RIPE Atlas
+N0957,RASCOM,AS20764,Зонд RIPE Atlas
+N0958,GHOSTnet,AS12586,Зонд RIPE Atlas
+N0959,ПАКТ,AS39087,Зонд RIPE Atlas
+N0960,Сеть AS196750,AS196750,Зонд RIPE Atlas
+N0961,RASCOM,AS20764,Зонд RIPE Atlas
+N0962,Сеть AS42518,AS42518,Зонд RIPE Atlas
+N0963,Global Network Management,AS42065,Зонд RIPE Atlas
+N0964,IT-Region,AS43966,Зонд RIPE Atlas
+N0965,PIN,AS44050,Зонд RIPE Atlas
+N0966,ПАКТ,AS39087,Зонд RIPE Atlas
+N0967,TVIP Media,AS51092,Зонд RIPE Atlas
+N0968,Сеть AS29329,AS29329,Зонд RIPE Atlas
+N0969,Невалинк,AS42668,Зонд RIPE Atlas
+N0970,IT-Region,AS43966,Зонд RIPE Atlas
+N0971,EdgeCenter,AS210756,Зонд RIPE Atlas
+N0972,Veesp,AS43317,Зонд RIPE Atlas
+N0973,Baxet,AS51659,Зонд RIPE Atlas
+N0974,FastVPS,AS200487,Зонд RIPE Atlas
+N0975,Сеть AS207239,AS207239,Зонд RIPE Atlas
+N0976,FastVPS,AS200487,Зонд RIPE Atlas
+N0977,Timeweb,AS9123,Зонд RIPE Atlas
+N0978,Sprinthost,AS35278,Зонд RIPE Atlas
+N0979,Baxet,AS51659,Зонд RIPE Atlas
+N0980,New Hosting Technologies,AS216334,Зонд RIPE Atlas
+N0981,Selectel,,Не уточнено
+N0982,Selectel,,Не уточнено
+N0983,PIN,,Не уточнено
+N0984,Ростелеком,,Не уточнено
+N0985,IT-Region,,Не уточнено
+N0986,IT-Region,,Не уточнено
+N0987,Сеть неизвестна,,Не уточнено
+N0988,HostUp,,Не уточнено
+N0989,ЭР-Телеком,AS41733,Зонд RIPE Atlas
+N0990,Сеть AS48670,AS48670,Зонд RIPE Atlas
+N0991,SkyNet,AS35807,Зонд RIPE Atlas
+N0992,Eneva,AS200483,Зонд RIPE Atlas
+N0993,Сеть AS48558,AS48558,Зонд RIPE Atlas
+N0994,Selectel,AS49505,Зонд RIPE Atlas
+N0995,Selectel,AS49505,Зонд RIPE Atlas
+N0996,Selectel,AS49505,Зонд RIPE Atlas
+N0997,SkyNet,AS35807,Зонд RIPE Atlas
+N0998,SkyNet,AS35807,Зонд RIPE Atlas
+N0999,Global Network Management,AS42065,Зонд RIPE Atlas
+N1000,Timeweb,AS9123,Зонд RIPE Atlas
+N1001,SkyNet,AS35807,Зонд RIPE Atlas
+N1002,Сеть AS48102,AS48102,Зонд RIPE Atlas
+N1003,Baxet,AS51659,Зонд RIPE Atlas
+N1004,Сеть неизвестна,,Не уточнено
+N1005,Сеть неизвестна,,Не уточнено
+N1006,Сеть неизвестна,,Не уточнено
+N1007,Сеть неизвестна,,Не уточнено
+N1008,Сеть неизвестна,,Не уточнено
+N1009,Сеть неизвестна,,Не уточнено
+N1010,Aeza,,Не уточнено
+N1011,Сеть неизвестна,,Не уточнено
+N1012,Сеть неизвестна,,Не уточнено
+N1013,Сеть неизвестна,,Не уточнено
+N1014,Сеть неизвестна,,Не уточнено
+N1015,Сеть неизвестна,,Не уточнено
+N1016,Sakhalin Cable Telesystems,,Не уточнено
+N1017,EDIS Global,,Не уточнено
+N1018,LightNode,,Не уточнено
+N1019,LightNode,,Не уточнено
+N1020,LightNode,,Не уточнено
+N1021,Akamai Linode,,Не уточнено
+N1022,Akamai Linode,,Не уточнено
+N1023,Misaka,,Не уточнено
+N1024,UpCloud,,Не уточнено
+N1025,Сеть неизвестна,,Не уточнено
+N1026,Сеть неизвестна,,Не уточнено
+N1027,Сеть неизвестна,,Не уточнено
+N1028,Сеть неизвестна,,Не уточнено
+N1029,ЭР-Телеком,AS41733,Не уточнено
+N1030,ЭР-Телеком,AS51570,Не уточнено
+N1031,Сеть неизвестна,,Не уточнено
+N1032,Сеть неизвестна,,Не уточнено
+N1033,Сеть неизвестна,,Не уточнено
+N1034,Сеть неизвестна,,Не уточнено
+N1035,Сеть неизвестна,,Не уточнено
+N1036,Сеть неизвестна,,Не уточнено
+N1037,Сеть неизвестна,,Не уточнено
+N1038,Сеть неизвестна,,Не уточнено
+N1039,Сеть неизвестна,,Не уточнено
+N1040,Сеть неизвестна,,Не уточнено
+N1041,Сеть неизвестна,,Не уточнено
+N1042,Сеть неизвестна,,Не уточнено
+N1043,Сеть неизвестна,,Не уточнено
+N1044,Сеть неизвестна,,Не уточнено
+N1045,Сеть неизвестна,,Не уточнено
+N1046,Сеть неизвестна,,Не уточнено
+N1047,Сеть неизвестна,,Не уточнено
+N1048,SkyNet,AS35807,Зонд RIPE Atlas
+N1049,Citytelecom,AS28762,Зонд RIPE Atlas
+N1050,Global Network Management,AS42065,Зонд RIPE Atlas
+N1051,Citytelecom,,Не уточнено
+N1052,LandVPS,,Не уточнено
+N1053,FastVPS,,Не уточнено
+N1054,EDIS Global,,Не уточнено
+N1055,Selectel,AS49505,VPS / ВМ
+N1056,Selectel,AS49505,VPS / ВМ
+N1057,Selectel,AS49505,VPS / ВМ
+N1058,Сеть неизвестна,,Не уточнено
+N1059,Сеть неизвестна,,Не уточнено
+N1060,Сеть неизвестна,,Не уточнено
+N1061,Сеть неизвестна,,Не уточнено
+N1062,H2.Nexus,,Не уточнено
+N1063,Сеть неизвестна,,Не уточнено
+N1064,Сеть неизвестна,,Не уточнено
+N1065,Сеть неизвестна,,Не уточнено
+N1066,Сеть неизвестна,,Не уточнено
+N1067,Сеть AS24739,AS24739,Зонд RIPE Atlas
+N1068,Сеть AS44030,AS44030,Зонд RIPE Atlas
+N1069,Обит,AS8492,Зонд RIPE Atlas
+N1070,Обит,AS8492,Зонд RIPE Atlas
+N1071,AirNet,AS44923,Зонд RIPE Atlas
+N1072,Сеть AS58158,AS58158,Зонд RIPE Atlas
+N1073,Сеть AS42893,AS42893,Зонд RIPE Atlas
+N1074,Обит,AS8492,Зонд RIPE Atlas
+N1075,Сеть AS35000,AS35000,Зонд RIPE Atlas
+N1076,Сеть AS44068,AS44068,Зонд RIPE Atlas
+N1077,Global Network Management,AS42065,Зонд RIPE Atlas
+N1078,AirNet,AS44923,Зонд RIPE Atlas
+N1079,Selectel,AS49505,VPS / ВМ
+N1080,Cloudrix,,Не уточнено
+N1081,Hetzner,,Не уточнено
+N1082,Сеть неизвестна,,Не уточнено
+N1083,Мобильная сеть,,Не уточнено
+N1084,Сеть неизвестна,,Не уточнено
+N1085,Мобильная сеть,,Не уточнено
+N1086,Globalping,,Зонд Globalping
+N1087,Сеть неизвестна,,Не уточнено
+N1088,Сеть неизвестна,,Не уточнено
+N1089,Сеть неизвестна,,Не уточнено
+N1090,Сеть неизвестна,,Зонд Globalping
+N1091,Сеть неизвестна,,Зонд Globalping
+N1092,Сеть неизвестна,,Зонд Globalping
+N1093,Сеть неизвестна,,Зонд Globalping
+N1094,Сеть неизвестна,,Зонд Globalping
+N1095,Сеть неизвестна,,Зонд Globalping
+N1096,Сеть неизвестна,,Зонд Globalping
+N1097,Сеть неизвестна,,Зонд Globalping
+N1098,Сеть неизвестна,,Зонд Globalping
+N1099,Сеть неизвестна,,Зонд Globalping
+N1100,Сеть неизвестна,,Зонд Globalping
+N1101,Сеть неизвестна,,Зонд Globalping
+N1102,Сеть неизвестна,,Зонд Globalping
+N1103,Сеть неизвестна,,Зонд Globalping
+N1104,Сеть неизвестна,,Зонд Globalping
+N1105,Сеть неизвестна,,Зонд Globalping
+N1106,Сеть неизвестна,,Зонд Globalping
+N1107,Сеть неизвестна,,Зонд Globalping
+N1108,Сеть неизвестна,,Зонд Globalping
+N1109,Сеть неизвестна,,Зонд Globalping
+N1110,Сеть неизвестна,,Не уточнено
+N1111,Сеть неизвестна,,Не уточнено
+N1112,Сеть неизвестна,,Не уточнено
+N1113,Сеть неизвестна,,Не уточнено
+N1114,Сеть неизвестна,,Не уточнено
+N1115,Сеть неизвестна,,Не уточнено
+N1116,Сеть неизвестна,,Не уточнено
+N1117,Сеть неизвестна,,Не уточнено
+N1118,Сеть неизвестна,,Не уточнено
+N1119,Обит,AS8492,Зонд RIPE Atlas
+N1120,Сеть неизвестна,,Не уточнено
+N1121,Сеть неизвестна,,Не уточнено
+N1122,МегаФон,,Мобильная сеть
+N1123,Сеть неизвестна,,Не уточнено
+N1124,Сеть неизвестна,,Не уточнено
+N1125,HostUp,,Не уточнено
+N1126,Сеть неизвестна,,Не уточнено
+N1127,Сеть неизвестна,,Не уточнено
+N1128,Сеть неизвестна,,Не уточнено
+N1129,Сеть неизвестна,,Не уточнено
+N1130,Сеть неизвестна,,Не уточнено
+N1131,Сеть неизвестна,,Не уточнено
+N1132,Сеть неизвестна,,Не уточнено
+N1133,Сеть неизвестна,,Не уточнено
+N1134,Сеть неизвестна,,Не уточнено
+N1135,Сеть неизвестна,,Не уточнено
+N1136,Сеть неизвестна,,Не уточнено
+N1137,Сеть неизвестна,,Не уточнено
+N1138,Сеть неизвестна,,Не уточнено
+N1139,Сеть неизвестна,,Не уточнено
+N1140,Сеть неизвестна,,Не уточнено
+N1141,Сеть неизвестна,,Не уточнено
+N1142,Сеть неизвестна,,Не уточнено
+N1143,Сеть неизвестна,,Не уточнено
+N1144,МегаФон,AS31213,Не уточнено
+N1145,Зонд без атрибуции,,Не уточнено
+N1146,Ростелеком,AS12389,Зонд RIPE Atlas
+N1147,Miran,AS41722,Зонд RIPE Atlas
+N1148,Яндекс,AS13238,Узел RIPE Atlas
+N1149,SkyNet,AS35807,Не уточнено
+N1150,Selectel,AS49505,VPS / ВМ
+N1151,Selectel,AS49505,VPS / ВМ
+N1152,Сеть неизвестна,,Не уточнено
+N1153,Сеть неизвестна,,Не уточнено
+N1154,Невалинк,AS42668,Зонд RIPE Atlas
+N1155,SkyNet,AS35807,Зонд RIPE Atlas
+N1156,Невалинк,AS42668,Зонд RIPE Atlas
+N1157,Beget,AS198610,Зонд RIPE Atlas
+N1158,Timeweb,AS9123,Зонд RIPE Atlas
+N1159,Timeweb,AS9123,Зонд RIPE Atlas
+N1160,TVIP Media,AS51092,Зонд RIPE Atlas
+N1161,IMAQLIQ,AS12555,Зонд RIPE Atlas
+N1162,RASCOM,AS20764,Зонд RIPE Atlas
+N1163,GHOSTnet,AS12586,Зонд RIPE Atlas
+N1164,RASCOM,AS20764,Зонд RIPE Atlas
+N1165,Сеть неизвестна,,Не уточнено
+N1166,Сеть неизвестна,,Не уточнено
+N1167,Сеть неизвестна,,Не уточнено
+N1168,Сеть неизвестна,,Не уточнено
+N1169,IT-Region,AS43966,Зонд RIPE Atlas
+N1170,Сеть неизвестна,,Не уточнено
+N1171,PIN,AS44050,Зонд RIPE Atlas
+N1172,SkyNet,AS35807,Зонд RIPE Atlas
+N1173,SkyNet,AS35807,Зонд RIPE Atlas
+N1174,SkyNet,AS35807,Зонд RIPE Atlas
+N1175,SkyNet,AS35807,Зонд RIPE Atlas
+N1176,SkyNet,,Зонд Globalping
+N1177,SkyNet,,Зонд доступа
+N1178,Сеть неизвестна,,Не уточнено
+N1179,Сеть неизвестна,,Не уточнено
+N1180,Сеть неизвестна,,Не уточнено
+N1181,Сеть неизвестна,,Не уточнено
+N1182,Сеть неизвестна,,Не уточнено
+N1183,SkyNet,AS35807,Зонд Globalping
+N1184,ЭР-Телеком,,Зонд Globalping
+N1185,ЭР-Телеком,AS41733,Зонд Globalping
+N1186,ЭР-Телеком,AS51570,Зонд Globalping
+N1187,Сеть AS207952,AS207952,Зонд RIPE Atlas
+N1188,Сеть неизвестна,,Не уточнено
+N1189,Liner,AS42765,Зонд RIPE Atlas
+N1190,Liner,AS42765,Зонд RIPE Atlas
+N1191,Сеть неизвестна,,Не уточнено
+N1192,Невалинк,AS42668,Зонд RIPE Atlas
+N1193,Сеть неизвестна,,Не уточнено
+N1194,ПАКТ,AS39087,Зонд RIPE Atlas
+N1195,Сеть неизвестна,,Не уточнено
+N1196,Ростелеком,AS12389,Зонд RIPE Atlas
+N1197,Ростелеком,AS12389,Зонд RIPE Atlas
+N1198,Сеть неизвестна,,Не уточнено
+N1199,Сеть неизвестна,,Не уточнено
+N1200,Сеть неизвестна,,Не уточнено
+N1201,Eneva,AS200483,Зонд RIPE Atlas
+N1202,Сеть неизвестна,,Не уточнено
+N1203,МегаФон,,Мобильная сеть
+N1204,GoodKar,,Не уточнено
+N1205,MegaAktau,,Не уточнено
+N1206,MegaAst,,Не уточнено
+N1207,Onehost,,Не уточнено
+N1208,Сеть неизвестна,,Не уточнено
+N1209,Сеть Москвы,,Не уточнено
+N1210,Сеть Петербурга,,Не уточнено
+N1211,Сеть Петербурга,,Не уточнено
+N1212,Сеть Петербурга,,Не уточнено
+N1213,Сеть неизвестна,,Не уточнено
+N1214,IncogNET,AS40663,Зонд Globalping
+N1215,No ACK Group,AS30893,Зонд Globalping
+N1216,Selectel,AS49505,VPS / ВМ
+N1217,Sprinthost,AS44559,VPS / ВМ
+N1218,TakeHost,,Не уточнено
+N1219,EDIS Global,,Тестовый узел
+N1220,Сеть неизвестна,,Не уточнено
+N1221,Cloudrix,,Не уточнено
+N1222,OC NETWORKS,AS209693,Зонд Globalping
+N1223,Oracle,AS31898,Зонд Globalping
+N1224,DELUXHOST,AS214677,Зонд Globalping
+N1225,synlinq.de,AS44486,Зонд Globalping
+N1226,Solid Systems,AS399275,Зонд Globalping
+N1227,DigitalOcean,AS14061,Зонд Globalping
+N1228,MASSIVEGRID,AS49683,Зонд Globalping
+N1229,HostBilby,AS401665,Зонд Globalping
+N1230,Сеть неизвестна,,Не уточнено
+N1231,МТС,,Не уточнено
+N1232,Сеть неизвестна,,Не уточнено
+N1233,Сеть неизвестна,,Не уточнено
+N1234,Сеть неизвестна,,Не уточнено
+N1235,Сеть неизвестна,,Не уточнено
+N1236,Сеть неизвестна,,Не уточнено
+N1237,Сеть неизвестна,,Не уточнено
+N1238,Сеть неизвестна,,Не уточнено
+N1239,Сеть неизвестна,,Не уточнено
+N1240,Сеть неизвестна,,Не уточнено
+N1241,Сеть неизвестна,,Не уточнено
+N1242,Сеть неизвестна,,Не уточнено
+N1243,Сеть неизвестна,,Не уточнено
+N1244,Сеть неизвестна,,Не уточнено
+N1245,Сеть неизвестна,,Не уточнено
+N1246,Сеть неизвестна,,Не уточнено
+N1247,Сеть неизвестна,,Не уточнено
+N1248,Сеть неизвестна,,Не уточнено
+N1249,Сеть неизвестна,,Не уточнено
+N1250,Сеть неизвестна,,Не уточнено
+N1251,Сеть неизвестна,,Не уточнено
+N1252,Сеть неизвестна,,Не уточнено
+N1253,Сеть неизвестна,,Не уточнено
+N1254,Сеть неизвестна,,Не уточнено
+N1255,Сеть неизвестна,,Не уточнено
+N1256,Сеть неизвестна,,Не уточнено
+N1257,Сеть неизвестна,,Не уточнено
+N1258,Сеть неизвестна,,Не уточнено
+N1259,Сеть неизвестна,,Не уточнено
+N1260,Сеть неизвестна,,Не уточнено
+N1261,Сеть неизвестна,,Не уточнено
+N1262,Сеть неизвестна,,Не уточнено
+N1263,Сеть неизвестна,,Не уточнено
+N1264,Сеть неизвестна,,Не уточнено
+N1265,Сеть неизвестна,,Не уточнено
+N1266,Сеть неизвестна,,Не уточнено
+N1267,Сеть неизвестна,,Не уточнено
+N1268,Сеть неизвестна,,Не уточнено
+N1269,Сеть неизвестна,,Не уточнено
+N1270,Сеть неизвестна,,Не уточнено
+N1271,Сеть неизвестна,,Не уточнено
+N1272,Сеть неизвестна,,Не уточнено
+N1273,Сеть неизвестна,,Не уточнено
+N1274,ExpressHost,AS197574,VPS / ВМ
+N1275,Сеть неизвестна,,Не уточнено
+N1276,Сеть неизвестна,,Не уточнено
+N1277,Сеть неизвестна,,Не уточнено
+N1278,Сеть Финляндии,,Не уточнено
+N1279,Сеть Петербурга,,Не уточнено
+N1280,4VPS,,Тестовый узел
+N1281,Avantel,,Тестовый узел
+N1282,EdgeCenter,,Не уточнено
+N1283,IMAQLIQ,,Не уточнено
+N1284,IMAQLIQ,,Не уточнено
+N1285,Linxdatacenter,,Тестовый узел
+N1286,RETN,,Не уточнено
+N1287,НИКС,,Тестовый узел
+N1288,Transroute,,Не уточнено
+N1289,Transroute,,Не уточнено
+N1290,Virty,,Не уточнено
+N1291,Selectel,AS50340,Зонд RIPE Atlas
+N1292,Сеть AS39503,AS39503,Зонд RIPE Atlas
+N1293,Selectel,AS49505,Зонд RIPE Atlas
+N1294,SkyNet,AS35807,Зонд RIPE Atlas
+N1295,Сеть AS29329,AS29329,Зонд RIPE Atlas
+N1296,IT-Region,AS43966,Зонд RIPE Atlas
+N1297,Сеть AS48558,AS48558,Зонд RIPE Atlas
+N1298,EdgeCenter,AS210756,Зонд RIPE Atlas
+N1299,Veesp,AS43317,Зонд RIPE Atlas
+N1300,Sprinthost,AS35278,Зонд RIPE Atlas
+N1301,Baxet,AS51659,Зонд RIPE Atlas
+N1302,FastVPS,AS200487,Зонд RIPE Atlas
+N1303,Alex Group,AS212165,Зонд RIPE Atlas
+N1304,Selectel,AS49505,Зонд RIPE Atlas
+N1305,Alex Group,AS212165,Зонд RIPE Atlas
+N1306,ЭР-Телеком,AS41733,Зонд RIPE Atlas
+N1307,Сеть AS207239,AS207239,Зонд RIPE Atlas
+N1308,RUVDS,AS214822,Зонд RIPE Atlas
+N1309,Baxet,AS51659,Зонд RIPE Atlas
+N1310,Baxet,AS51659,Зонд RIPE Atlas
+N1311,FastVPS,AS200487,Зонд RIPE Atlas
+N1312,Сеть AS207822,AS207822,Зонд RIPE Atlas
+N1313,Selectel,AS49505,Зонд RIPE Atlas
+N1314,Ростелеком,AS12389,Зонд RIPE Atlas
+N1315,Timeweb,AS9123,Зонд RIPE Atlas
+N1316,Зонд RIPE Atlas,,Зонд RIPE Atlas
+N1317,Sprinthost,AS35278,Зонд RIPE Atlas
+N1318,Timeweb,AS9123,Зонд RIPE Atlas
+N1319,Baxet,AS51659,Зонд RIPE Atlas
+N1320,Selectel,AS49505,Зонд RIPE Atlas
+N1321,RUVDS,AS214822,Зонд RIPE Atlas
+N1322,Timeweb,AS9123,Зонд RIPE Atlas
+N1323,New Hosting Technologies,AS216334,Зонд RIPE Atlas
+N1324,SkyNet,AS35807,Зонд RIPE Atlas
+N1325,SkyNet,AS35807,Зонд RIPE Atlas
+N1326,Сеть AS48670,AS48670,Зонд RIPE Atlas
+N1327,Miran,AS41722,Зонд RIPE Atlas
+N1328,Сеть AS196750,AS196750,Зонд RIPE Atlas
+N1329,Сеть AS42518,AS42518,Зонд RIPE Atlas
+N1330,Сеть AS199860,AS199860,Зонд RIPE Atlas
+N1331,Global Network Management,AS42065,Зонд RIPE Atlas
+N1332,Ростелеком,AS12389,Зонд RIPE Atlas
+N1333,IT-Region,AS43966,Зонд RIPE Atlas
+N1334,ПАКТ,AS39087,Зонд RIPE Atlas
+N1335,Сеть AS42893,AS42893,Зонд RIPE Atlas
+N1336,SkyNet,AS35807,Зонд RIPE Atlas
+N1337,PIN,AS44050,Зонд RIPE Atlas
+N1338,SkyNet,AS35807,Зонд RIPE Atlas
+N1339,Сеть AS48102,AS48102,Зонд RIPE Atlas
+N1340,Veesp,AS43317,Узел RIPE Atlas
+N1341,Selectel,AS49505,Узел RIPE Atlas
+N1342,Misaka,AS57578,Узел RIPE Atlas
+N1343,PIN,AS44050,Узел RIPE Atlas
+N1344,KVMka,,Тестовый узел
+N1345,FastVPS,,Тестовый узел
+N1346,LandVPS,,Тестовый узел
+N1347,Hexcore,,Тестовый узел
+N1348,GBNHost,,Тестовый узел
+N1349,Veesp,,Тестовый узел
+N1350,4VPS,,Тестовый узел
+N1351,FastVPS,,Зонд Globalping
+N1352,KVMka,,Зонд Globalping
+N1353,LandVPS,,Зонд Globalping
+N1354,PINVDS,,Зонд Globalping
+N1355,Citytelecom,,Зонд Globalping
+N1356,Sprinthost,,Зонд Globalping
+N1357,Miran,,Зонд Globalping
+N1358,Veesp,,Зонд Globalping
+N1359,Selectel,,Зонд Globalping
+N1360,EDIS Global,,Зонд Globalping
+N1361,RUVDS,,Не уточнено
+N1362,Selectel,AS49505,VPS / ВМ
+N1363,Sprinthost,AS44559,VPS / ВМ
+N1364,Selectel,AS49505,VPS / ВМ
+N1365,Selectel,AS49505,VPS / ВМ
+N1366,Билайн,,Не уточнено
+N1367,Miran,,Не уточнено
+N1368,Miran,,Не уточнено
+N1369,Сеть неизвестна,,Не уточнено
+N1370,Сеть неизвестна,,Не уточнено
+N1371,Сеть неизвестна,,Не уточнено
+N1372,Сеть неизвестна,,Не уточнено
+N1373,Сеть неизвестна,,Не уточнено
+N1374,Сеть неизвестна,,Не уточнено
+N1375,Сеть неизвестна,,Не уточнено
+N1376,Сеть неизвестна,,Не уточнено
+N1377,Сеть неизвестна,,Не уточнено
+N1378,Сеть неизвестна,,Зонд Globalping
+N1379,Сеть неизвестна,,Зонд Globalping
+N1380,Avantel,,Не уточнено
+N1381,Билайн,,Не уточнено
+N1382,НИКС,,Не уточнено
+N1383,НИКС,,Не уточнено
+N1384,ЭР-Телеком,,Не уточнено
+N1385,SkyNet,,Не уточнено
+N1386,Misaka,,Не уточнено
+N1387,Сеть неизвестна,,Не уточнено
+N1388,Сеть неизвестна,,Не уточнено
+N1389,OVHcloud,AS16276,Зонд Globalping
+N1390,Сеть AS58087,AS58087,Зонд Globalping
+N1391,Newserverlife,AS49791,Зонд Globalping
+N1392,Hiper,AS203953,Зонд Globalping
+N1393,M247,AS9009,Зонд Globalping
+N1394,Free,AS12322,Зонд Globalping
+N1395,Telia,AS8764,Зонд Globalping
+N1396,KPN,AS1136,Зонд Globalping
+N1397,Leaseweb,AS60781,Зонд Globalping
+N1398,Gigahost,AS56655,Зонд Globalping
+N1399,Free Range Cloud Hosting,AS53356,Зонд Globalping
+N1400,Inios,AS209378,Зонд Globalping
+N1401,AQUILENET,AS211882,Зонд Globalping
+N1402,Orange,AS3215,Зонд Globalping
+N1403,Leaseweb,AS133752,Зонд Globalping
+N1404,AkileCloud Network,AS61112,Зонд Globalping
+N1405,Prinode,AS43969,Зонд Globalping
+N1406,Data Communication Business Group,AS3462,Зонд Globalping
+N1407,Digital United,AS4780,Зонд Globalping
+N1408,Oracle,AS31898,Зонд Globalping
+N1409,South Park Networks,AS214379,Зонд Globalping
+N1410,VDSka,AS50053,Зонд Globalping
+N1411,Oracle,AS31898,Зонд Globalping
+N1412,Tele2,AS1257,Зонд Globalping
+N1413,Elisa,AS2586,Зонд Globalping
+N1414,INFONET,AS8728,Зонд Globalping
+N1415,WaveCom,AS34702,Зонд Globalping
+N1416,Сеть AS41745,AS41745,Зонд Globalping
+N1417,ExpressHost,AS197574,Зонд Globalping
+N1418,CLOUD.DOG,AS198068,Зонд Globalping
+N1419,MHost,AS200823,Зонд Globalping
+N1420,zGato Global Network,AS205563,Зонд Globalping
+N1421,Brainoza,AS214790,Зонд Globalping
+N1422,H2.Nexus,AS215730,Зонд Globalping
+N1423,Elisa,AS719,Зонд Globalping
+N1424,CSC - Tieteen tietotekniikan keskus,AS1741,Зонд Globalping
+N1425,Сеть AS41745,AS41745,Зонд Globalping
+N1426,HOSTKEY,AS57043,Зонд Globalping
+N1427,Scalaxy,AS58061,Зонд Globalping
+N1428,BrainStorm Network,AS136258,Зонд Globalping
+N1429,GLH Netsolutions,AS200444,Зонд Globalping
+N1430,FlokiNET,AS200651,Зонд Globalping
+N1431,Magna Capax Finland,AS203003,Зонд Globalping
+N1432,Ghita Telekom,AS204785,Зонд Globalping
+N1433,Web1,AS207003,Зонд Globalping
+N1434,SERV.HOST GROUP,AS207957,Зонд Globalping
+N1435,WEDOS Internet,AS208414,Зонд Globalping
+N1436,OC NETWORKS,AS209693,Зонд Globalping
+N1437,Aeza,AS210644,Зонд Globalping
+N1438,Сеть AS211507,AS211507,Зонд Globalping
+N1439,LIVI HOSTING,AS212706,Зонд Globalping
+N1440,Play2Go,AS215439,Зонд Globalping
+N1441,H2.Nexus,AS215730,Зонд Globalping
+N1442,TakeHost,AS218135,Зонд Globalping
+N1443,Google,AS396982,Зонд Globalping
+N1444,Beget,AS198610,Зонд Globalping
+N1445,Tele2,AS1257,Зонд Globalping
+N1446,Telia,AS3301,Зонд Globalping
+N1447,Obenet,AS3399,Зонд Globalping
+N1448,Telenor,AS8434,Зонд Globalping
+N1449,Melbikomas,AS8849,Зонд Globalping
+N1450,GlobalConnect,AS12552,Зонд Globalping
+N1451,Amazon,AS16509,Зонд Globalping
+N1452,Vultr,AS20473,Зонд Globalping
+N1453,Bredband2,AS29518,Зонд Globalping
+N1454,CacheFly,AS30081,Зонд Globalping
+N1455,Oracle,AS31898,Зонд Globalping
+N1456,Telenor,AS33885,Зонд Globalping
+N1457,Materialism,AS39287,Зонд Globalping
+N1458,31173 Services,AS39351,Зонд Globalping
+N1459,Сеть AS41745,AS41745,Зонд Globalping
+N1460,Obehosting,AS42675,Зонд Globalping
+N1461,Pipe Networks,AS49592,Зонд Globalping
+N1462,Internetport Sweden,AS49770,Зонд Globalping
+N1463,Advania IMP,AS57208,Зонд Globalping
+N1464,Akamai,AS63949,Зонд Globalping
+N1465,BrainStorm Network,AS136258,Зонд Globalping
+N1466,Сеть AS199133,AS199133,Зонд Globalping
+N1467,AlexHost,AS200019,Зонд Globalping
+N1468,MVPS,AS202448,Зонд Globalping
+N1469,WEDOS Internet,AS208414,Зонд Globalping
+N1470,SweHosting,AS208453,Зонд Globalping
+N1471,Privex,AS210083,Зонд Globalping
+N1472,Aeza,AS210644,Зонд Globalping
+N1473,HostUp,AS214640,Зонд Globalping
+N1474,Skhron,AS215467,Зонд Globalping
+N1475,Hollander & Jacobsen,AS215960,Зонд Globalping
+N1476,SEBEK,AS216129,Зонд Globalping
+N1477,One Zero Group,AS218973,Зонд Globalping
+N1478,Hetzner,AS24940,VPS / ВМ
+N1479,Cloud.ru,AS208677,VPS / ВМ
+N1480,Senko Digital,AS213520,VPS / ВМ
+N1481,Hetzner,AS24940,VPS / ВМ
+N1482,Ростелеком Облако,AS12389,VPS / ВМ
